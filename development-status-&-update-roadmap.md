@@ -5,5 +5,5 @@ Welcome! If you are looking for information about the future of this mod, be it 
 |-|-|-|
 | 1.21.x | Forge/Fabric | planned |
 | 1.20.1 | Forge/Fabric | Continued Support |
-| 1.19.2 | Forge/Fabric | Continued Support (end with create 0.6) |
-| 1.18.2 | Forge/Fabric | Continued Support (end with create 0.6) |
+| 1.19.2 | Forge/Fabric | Continued Support (ends with create 0.6) |
+| 1.18.2 | Forge/Fabric | Continued Support (ends with create 0.6) |
