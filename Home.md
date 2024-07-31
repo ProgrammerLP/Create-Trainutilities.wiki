@@ -4,4 +4,4 @@ Welcome to the Create-Trainutilities wiki! This wiki mostly covers changelogs an
 - [Common issues](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Common-issues)
 - [Changelogs](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Versions)
 - dev status
-- Translation
+- [Translation](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Translation)
