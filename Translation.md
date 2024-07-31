@@ -1,0 +1,65 @@
+Your help in translating is greatly appreciated, so if you would like to help translate, you can read here how to do so.
+
+## How to help translate this mod
+
+at the bottom is the current translation file for english, if you want to translate into another language copy the text below.
+
+a translation file is structured like this:
+```json
+"translation_key": "translation_value",
+```
+please only change the TRANSLATION_VALUE, because the key is important for the mod and should'nt be changed.
+
+Now its your turn, edit the file and send it back to me, but how?
+you can open an issue or join my Discord Server to suggest it there!
+
+ ```json
+{
+  "block.trainutilities.frameless_glass": "frameless glass",
+  "block.trainutilities.top_redline_block": "DB IC(E) line block (top)",
+  "block.trainutilities.bottom_redline_block": "DB IC(E) line block (bottom)",
+  "block.trainutilities.leftsloped_redline_block": "DB IC(E) sloped line block (left)",
+  "block.trainutilities.rightsloped_redline_block": "DB IC(E) sloped line block (right)",
+  "block.trainutilities.pkp_ic_top_green_line_block":  "PKP Intercity line block (top, green)",
+  "block.trainutilities.pkp_ic_top_yellow_line_block": "PKP Intercity line block (top, yellow)",
+  "block.trainutilities.pkp_ic_top_blue_line_block": "PKP Intercity line block (top, blue)",
+  "block.trainutilities.pkp_ic_bottom_green_line_block": " PKP Intercity line block (bottom, green)",
+  "block.trainutilities.pkp_ic_bottom_yellow_line_block": "PKP Intercity line block (bottom, yellow)",
+  "block.trainutilities.pkp_ic_bottom_blue_line_block": "PKP Intercity line block (bottom, blue)",
+
+  "block.trainutilities.door_ice": "DB ICE door",
+  "block.trainutilities.door_ic2": "DB IC2 door",
+  "block.trainutilities.door_rrx": "Desiro HC door (RRX design)",
+  "block.trainutilities.door_flirt": "Stadler Flirt 3 XL door (VRR design)",
+  "block.trainutilities.door_sw_nyc": "NYC subway door",
+  "block.trainutilities.door_pkp_ic_white": "PKP intercity door (white)",
+  "block.trainutilities.door_pkp_ic_blue": "PKP intercity door (blue)",
+  "block.trainutilities.door_goahead_desiro": "Desiro HC door (GoAhead design)",
+
+  "block.trainutilities.de_platform_block": "german platform block",
+  "block.trainutilities.nl_platform_block": "dutch platform block",
+
+  "sound.trainutilities.door_ice_open": "ICE door opens",
+  "sound.trainutilities.door_ice_close": "ICE door closes",
+  "sound.trainutilities.door_rrx_open": "RRX door opens",
+  "sound.trainutilities.door_rrx_close": "RRX door closes",
+  "sound.trainutilities.door_ic2_open": "IC2 door opens",
+  "sound.trainutilities.door_ic2_close": "IC2 door closes",
+  "sound.trainutilities.door_flirt_open": "Stadler Flirt door opens",
+  "sound.trainutilities.door_flirt_close": "Stadler Flirt door closes",
+  "sound.trainutilities.door_sw_nyc_open": "NYC subway door opens",
+  "sound.trainutilities.door_sw_nyc_close": "NYC subway door closes",
+  "sound.trainutilities.door_pkp_ic_open": "PKP intercity door opens",
+  "sound.trainutilities.door_pkp_ic_close": "PKP intercity door closes",
+
+  "advancement.trainutilities.platform_block": "Modern Age",
+  "advancement.trainutilities.platform_block.description": "Receive a platform block",
+  "advancement.trainutilities.doors": "Is this the reality?",
+  "advancement.trainutilities.doors.description": "Receive one of the new trainutilities doors",
+
+  "itemGroup.trainutilities.trainutils_tab": "TrainUtilities",
+
+  "gui.trainutilities.selection_screen.blockplacementscreen_de": "german platform blocks",
+  "gui.trainutilities.selection_screen.blockplacementscreen_nl": "dutch platform blocks"
+}
+```
