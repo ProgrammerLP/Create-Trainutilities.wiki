@@ -7,3 +7,15 @@ Welcome! If you are looking for information about the future of this mod, be it 
 | 1.20.1 | Forge/Fabric | Continued Support |
 | 1.19.2 | Forge/Fabric | Continued Support (ends before create 0.6) |
 | 1.18.2 | Forge/Fabric | Continued Support (ends before create 0.6) |
+
+## Create: TrainUtilities Roadmap
+Important!: These are only plans that have been drawn up by me. This is not a fixed order. Things can always change. It only serves to have a certain overview for the future of the mod.
+
+| Mod version | features | status |
+|-|-|-|
+| v2.2.0 | <ul><li>elevator doors</li><li>noise isolation wall</li><li>DB ICE L door</li><li>DB ICE modern door</li><li>DB IC 1 door</li><li>Stadler Flirt 3 XL door (vias design)</li><li>London Underground style doors</li><li>CIS blocks & doors</li></ul> | in progress |
+| v2.3.0 | <ul><li>Classic/S-Bahn doors (doors in all concrete colors)</li><li>Integral door</li><li>Talent 1-3 doors</li></ul> | planned |
+| v2.4.0 | <b>Glowing Horizons<b> <ul><li>?</li><li>?</li></ul> | planned |
+
+## Create: TrainUtilities update history
+- [Versions](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Versions)
