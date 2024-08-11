@@ -16,7 +16,7 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 | v2.2.0 | <ul><li>elevator doors :white_check_mark:</li><li>DB ICE modern door :white_check_mark:</li><li>DB IC 1 door :white_check_mark:</li><li>Stadler Flirt 3 XL door (vias design) :white_check_mark:</li><li>London Underground style doors</li><li>CIS blocks & doors</li><li>Framedblock support :white_check_mark:</li></ul> | in progress |
 | v2.3.0 | <ul><li>noise isolation wall</li><li>DB BR422/423 door</li><li>Integral door</li><li>Talent 1-3 doors</li><li>railjet door</li><li>swiss station signs</li></ul> | planned |
 | v2.4.0 | <b>Glowing Horizons<b> <ul><li>?</li></ul> | planned |
-| v2.5.0 | <b>structuresb> <ul><li>?</li></ul> | planned |
+| v2.5.0 | <b>structures</b> <ul><li>?</li></ul> | planned |
 
 ## Create: TrainUtilities update history
 - [Versions](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Versions)
