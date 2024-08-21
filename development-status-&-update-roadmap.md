@@ -13,7 +13,7 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 
 | Mod version | features | status |
 |-|-|-|
-| v2.2.0 | <ul><li>elevator doors :white_check_mark:</li><li>DB ICE modern door :white_check_mark:</li><li>DB IC 1 door :white_check_mark:</li><li>Stadler Flirt 3 XL door (vias design) :white_check_mark:</li><li>create styled andesite doors</li><li>London Underground style doors :white_check_mark:</li><li>CIS blocks & doors</li><li>Ungarian Stadler Flirt door</li><li>Framedblock support :white_check_mark:</li></ul> | in progress |
+| v2.2.0 | <ul><li>elevator doors :white_check_mark:</li><li>DB ICE modern door :white_check_mark:</li><li>DB IC 1 door :white_check_mark:</li><li>Stadler Flirt 3 XL door (vias design) :white_check_mark:</li><li>create styled andesite doors</li><li>London Underground style doors :white_check_mark:</li><li>CIS blocks & doors :white_check_mark:</li><li>Ungarian Stadler Flirt door</li><li>Framedblock support :white_check_mark:</li></ul> | in progress |
 | v2.3.0 | <ul><li>noise isolation wall</li><li>DB BR422/423 door</li><li>Integral door</li><li>Talent 1-3 doors</li><li>railjet door</li><li>swiss station signs</li><li>create styled iron doors</li></ul> | planned |
 | v2.4.0 | <b>Glowing Horizons<b> <ul><li>?</li></ul> | planned |
 | v2.5.0 | <b>Ancient Echoes</b> <ul><li>?</li></ul> | planned |
