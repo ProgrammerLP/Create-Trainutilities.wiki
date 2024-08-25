@@ -2,6 +2,10 @@ Here you can find the changelogs for each version :D
 
 ---
 
+- [Version 2.2.0](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/v2.2.0)
+
+---
+
 - [Version 2.1.1](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/v2.1.1)
 - [Version 2.1.0](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/v2.1.0)
 
