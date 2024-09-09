@@ -13,7 +13,7 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 
 | Mod version | features | status |
 |-|-|-|
-| v2.3.0 | <ul><li>noise isolation wall :white_check_mark:</li><li>DB BR422/423 door</li><li>Integral door</li><li>Talent 1-3 doors</li><li>railjet door</li><li>swiss station signs :white_check_mark:</li><li>create styled iron doors :white_check_mark:</li></ul> | in progress |
+| v2.3.0 | <ul><li>noise isolation wall :white_check_mark:</li><li>DB BR422/423 door</li><li>Integral door</li><li>Talent 1-3 doors</li><li>railjet door :white_check_mark:</li><li>swiss station signs :white_check_mark:</li><li>create styled iron doors :white_check_mark:</li></ul> | in progress |
 | v2.4.0 | <b>Glowing Horizons<b> <ul><li>?</li></ul> | planned |
 | v2.5.0 | <b>Ancient Echoes</b> <ul><li>?</li></ul> | planned |
 
