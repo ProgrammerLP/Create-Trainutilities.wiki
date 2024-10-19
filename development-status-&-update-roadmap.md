@@ -13,8 +13,7 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 
 | Mod version | features | status |
 |-|-|-|
-| v2.3.0 | <ul><li>change door sound ✅</li><li>noise isolation wall :white_check_mark:</li><li>DB BR422/423 door :white_check_mark:</li><li>Talent 1-3 doors ✅</li><li>Car Urbos 3 door ✅</li><li>railjet door :white_check_mark:</li><li>swiss station signs :white_check_mark:</li><li>create styled iron doors :white_check_mark:</li></ul> | in progress |
-| v2.4.0 | <b>Glowing Horizons<b> <ul><li>Interior light</li><li>taillight and headlight</li><li>controlling with contraption controll</li></ul> | planned |
+| v2.4.0 | <b>Glowing Horizons<b> <ul><li>Interior light</li><li>taillight and headlight</li><li>controlling with contraption controll</li></ul> | in progress |
 | v2.5.0 | <b>Ancient Echoes</b> <ul><li>?</li></ul> | planned |
 
 ## Create: TrainUtilities update history
