@@ -13,7 +13,7 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 
 | Mod version | features | status |
 |-|-|-|
-| 3.0.0 | <b>Create 6.0</b> | planned |
+| 3.0.0 | <b>Create 6.0</b> | planned (waiting for Create Fabric) |
 | 3.1.0 | <b>Glowing Horizons</b> <ul><li>Interior light</li><li>taillight and headlight</li><li>controlling with contraption controll</li></ul> | in progress (comes after Create 6.0 update) |
 | 3.2.0 | <b>Ancient Echoes</b> <ul><li>?</li></ul> | planned |
 
