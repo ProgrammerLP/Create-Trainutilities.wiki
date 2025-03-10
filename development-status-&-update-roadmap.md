@@ -5,8 +5,8 @@ Welcome! If you are looking for information about the future of this mod, be it 
 |-|-|-|
 | 1.21.x | Forge/Fabric | planned |
 | 1.20.1 | Forge/Fabric | Continued Support |
-| 1.19.2 | Forge/Fabric | Continued Support (ends before create 0.5.2) |
-| 1.18.2 | Forge/Fabric | Continued Support (ends before create 0.5.2) |
+| 1.19.2 | Forge/Fabric | available (2.3.1) |
+| 1.18.2 | Forge/Fabric | available (2.3.1) |
 
 ## Create: TrainUtilities Roadmap
 Important!: These are only plans that have been drawn up by me. This is not a fixed order. Things can always change. It only serves to have a certain overview for the future of the mod.
