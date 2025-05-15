@@ -14,4 +14,4 @@
 
 ## Special thanks to
 - MrJulsen
-- you for using this mod :)
+- and You for using this mod :)
