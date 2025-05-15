@@ -1,5 +1,3 @@
-# Credits
-
 ## Programming
 - ProgrammerLP
 
