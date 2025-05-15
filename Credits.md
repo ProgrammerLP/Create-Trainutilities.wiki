@@ -1,6 +1,6 @@
 # Credits
 
-## Programmer
+## Programming
 - ProgrammerLP
 
 ## Textures
