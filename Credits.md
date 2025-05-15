@@ -1,6 +1,9 @@
 ## Programming
 - ProgrammerLP
 
+## 3D-Modelling
+- ProgrammerLP
+
 ## Textures
 - ProgrammerLP
 - OneLink
@@ -9,6 +12,12 @@
 ## Sounds
 - ProgrammerLP
 - Phyroks
+
+## Localization
+- ProgrammerLP (English, German)
+- Timanfour (Spanish)
+- Panzimy (Czech)
+- Best-Jaro (Russian)
 
 ## Special thanks to
 - MrJulsen
