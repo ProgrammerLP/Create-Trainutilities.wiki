@@ -3,7 +3,8 @@ Welcome! If you are looking for information about the future of this mod, be it 
 ## Supported Minecraft Versions
 | Version | Modloader | status of servicing |
 |-|-|-|
-| 1.21.x | Forge/Fabric | planned (3.0.0) |
+| 1.21.2+ | NeoForge | waiting for Create |
+| 1.21.1 | NeoForge | Continued Support |
 | 1.20.1 | Forge/Fabric | Continued Support |
 | 1.19.2 | Forge/Fabric | available (2.3.1) |
 | 1.18.2 | Forge/Fabric | available (2.3.1) |
@@ -13,7 +14,6 @@ Important!: These are only plans that have been drawn up by me. This is not a fi
 
 | Mod version | features | status |
 |-|-|-|
-| 3.0.0 | <b>Create 6.0</b> | planned (waiting for Create Fabric) |
 | 3.1.0 | <b>Community Update</b> | planned |
 
 ## Create: TrainUtilities update history
