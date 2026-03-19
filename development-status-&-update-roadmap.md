@@ -3,7 +3,7 @@ Welcome! If you are looking for information about the future of this mod, be it 
 ## Supported Minecraft Versions
 | Version | Modloader | status of servicing |
 |-|-|-|
-| 1.21.2+ | NeoForge | waiting for Create |
+| 26.1 | NeoForge | waiting for Create |
 | 1.21.1 | NeoForge | Continued Support |
 | 1.20.1 | Forge/Fabric | Continued Support |
 | 1.19.2 | Forge/Fabric | available (2.3.1) |
