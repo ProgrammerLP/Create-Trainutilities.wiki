@@ -20,9 +20,11 @@
 ## Localization
 - ProgrammerLP (English, German)
 - Timanfour (Spanish)
+- AlbertoSaurio (Spanish)
 - Panzimy (Czech)
 - Best-Jaro (Russian)
 - Alba0404 (French)
+- Jim139129 (Chinese)
 
 ## Special thanks to
 - MrJulsen
