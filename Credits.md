@@ -9,7 +9,7 @@
 
 ## Textures
 - ProgrammerLP
-- OneLink
+- CircuitScout
 - Vinicius M
 
 ## Sounds
