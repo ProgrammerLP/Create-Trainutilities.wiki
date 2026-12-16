@@ -7,8 +7,8 @@ You want to create soundpacks or ctd addons? Take a look at this:
 - [Soundpacks]()
 
 ### 1.21.1
-- [Addons]()
-- [Soundpacks]()
+- [Addons](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-addon-for-1.21.1)
+- [Soundpacks](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1)
 
 
 
