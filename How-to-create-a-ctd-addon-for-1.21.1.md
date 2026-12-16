@@ -10,7 +10,7 @@ A door registered through it is a full train door, exactly like the built-in one
 - trains wait until their doors have finished closing before they depart
 - Steam 'n' Rails door modes, when Steam 'n' Rails is installed
 
-Sounds are not code: they are JSON definitions in your assets, explained in [DOOR_SOUNDS.md](DOOR_SOUNDS.md).
+Sounds are not code: they are JSON definitions in your assets, explained in [DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1).
 The same files work in resource packs.
 
 - [Requirements](#requirements)
@@ -122,7 +122,7 @@ the block and its item, e.g. `door_my_train` becomes `myaddon:door_my_train`. Ev
 | `defaultSettings(DoorSettings settings)` | as above | Like `defaultSound`, with different sounds for opening and closing. |
 | `tintedGlass()` | off | For semi transparent glass, see [Tinted glass](#tinted-glass). |
 | `folding()` | off | A folding door instead of a sliding one, see [Folding doors](#folding-doors). |
-| `sound(SoundType soundType)` | `SoundType.METAL` | Sound of placing, breaking and stepping on the door, e.g. `SoundType.WOOD` for a wooden door. The opening and closing sounds are door sounds, see [DOOR_SOUNDS.md](DOOR_SOUNDS.md). |
+| `sound(SoundType soundType)` | `SoundType.METAL` | Sound of placing, breaking and stepping on the door, e.g. `SoundType.WOOD` for a wooden door. The opening and closing sounds are door sounds, see [DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1). |
 | `color(MapColor color)` | `MapColor.METAL` | Color of the block on maps. |
 | `tab(ResourceKey<CreativeModeTab> tab)` | no tab | Creative tab of the door item. Without one the item is in no tab. |
 | `transform(NonNullUnaryOperator<BlockBuilder<TrainSlidingDoorBlock, CreateRegistrate>> change)` | none | Any further change to the Registrate builder, applied right before it registers, e.g. `.lang(...)` or blockstate datagen. Can be called several times, the changes add up. |
@@ -264,7 +264,7 @@ For example `data/minecraft/tags/blocks/doors.json`:
 ```
 
 1. Create the sound definition `assets/myaddon/train_door_sounds/my_train.json` with its sound events and files, as
-   described in [DOOR_SOUNDS.md](DOOR_SOUNDS.md). It also shows up for every other door in the settings screen.
+   described in [DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1). It also shows up for every other door in the settings screen.
 2. Pass the **lengths of your sound files** as durations: seconds × 20, rounded. The server cannot measure sound
    files, so it relies on these numbers until a player picks a sound in the screen. An easy way to get them: pick
    the sound in the settings screen in game, the screen shows the measured length next to it.
@@ -279,7 +279,7 @@ Different sounds for opening and closing:
 ```
 
 If the sound definition has a `warning` (trains beep before the doors close, see
-[DOOR_SOUNDS.md](DOOR_SOUNDS.md#warning-before-closing)), pass its length as well, otherwise doors that were never
+[DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1#warning-before-closing)), pass its length as well, otherwise doors that were never
 configured do not warn:
 
 ```java
@@ -289,7 +289,7 @@ configured do not warn:
 With `DoorSettings` that is `new DoorSettings(openSound, closeSound, 42, 45, true, 40)`.
 
 You can also use a built-in sound, e.g. `ResourceLocation.fromNamespaceAndPath("trainutilities", "ice")` with 39 and 60 ticks.
-All built-in sounds and their lengths are listed in [DOOR_SOUNDS.md](DOOR_SOUNDS.md#built-in-sounds).
+All built-in sounds and their lengths are listed in [DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1#built-in-sounds).
 
 ## Tinted glass
 
@@ -326,7 +326,7 @@ The built-in folding doors (`door_industrial_iron`) are a good template. Their c
 - [ ] blockstate, the four block models and the item model
 - [ ] lang entry
 - [ ] loot table and tags (datagen or by hand)
-- [ ] sound definition, sound events and `.ogg` files, if the door has its own sound ([DOOR_SOUNDS.md](DOOR_SOUNDS.md))
+- [ ] sound definition, sound events and `.ogg` files, if the door has its own sound ([DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1))
 - [ ] `tintedGlass()` for semi transparent glass
 - [ ] folding doors: `folding()` and `registerFoldingDoorModels(...)` on the client
 
@@ -351,4 +351,4 @@ station screen) and, with Steam 'n' Rails, the door mode set on the door with a 
 **The item is not in a creative tab.** Pass one with `tab(...)`.
 
 **My sound does not show up, or plays the wrong sound.** See the troubleshooting section of
-[DOOR_SOUNDS.md](DOOR_SOUNDS.md#troubleshooting).
+[DOOR_SOUNDS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-soundpack-for-1.21.1#troubleshooting).
