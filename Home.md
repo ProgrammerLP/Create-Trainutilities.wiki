@@ -1,8 +1,16 @@
-Welcome to the Create-Trainutilities wiki! This wiki mostly covers changelogs and other stuff. so take a look! :D
+Welcome to the Create Train Doors wiki!
 
-## Navigation
-- [Common issues](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Common-issues)
-- [Changelogs](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Versions)
-- [dev status](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/development-status-&-update-roadmap)
-- [Translation](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Translation)
+You want to create soundpacks or ctd addons? Take a look at this:
+
+### 1.20.1
+- [Addons]()
+- [Soundpacks]()
+
+### 1.21.1
+- [Addons]()
+- [Soundpacks]()
+
+
+
+
 - [Credits](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/Credits)
