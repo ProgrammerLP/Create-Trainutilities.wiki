@@ -4,7 +4,7 @@ Every train door has an **opening sound** and a **closing sound**. Players pick 
 (sneak and right click a placed door), or copy them from one door to others with Create's clipboard.
 
 Door sounds are defined in small JSON files. They come with Create Train Doors, and **resource packs can add their
-own** next to them, without any code. Mods can ship them the same way (see [ADDONS.md](ADDONS.md)).
+own** next to them, without any code. Mods can ship them the same way (see [ADDONS](https://github.com/ProgrammerLP/Create-Trainutilities/wiki/How-to-create-a-ctd-addon-for-1.21.1)).
 
 The door animation always takes as long as its sound plays: picking a sound also sets how long the door takes to
 open and to close. A closing sound can also come with a **warning**, the beeping trains play before their doors
